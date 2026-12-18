@@ -17,3 +17,5 @@ Bài nghe ôn tập theo từng Unit / Lesson (English 4 Global Success).
 - [G4 Unit5 L1 Listening](https://dteduvn.github.io/LUYEN-NGHE-LOP-4/G4_Unit5_L1_Listening.html)
 - [G4 Unit5 L2 Listening](https://dteduvn.github.io/LUYEN-NGHE-LOP-4/G4_Unit5_L2_Listening.html)
 - [G4 Unit5 L3 Listening](https://dteduvn.github.io/LUYEN-NGHE-LOP-4/G4_Unit5_L3_Listening.html)
+
+**Nghe trên lớp (cô dùng):** [G4_Nghe_Tren_Lop](https://dteduvn.github.io/LUYEN-NGHE-LOP-4/G4_Nghe_Tren_Lop.html)
